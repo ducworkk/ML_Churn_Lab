@@ -1,5 +1,5 @@
 [project]
 name = "ml-churn-lab"
-version = "0.7.2"
+version = "0.8.3"
 description = "Feature engineering and logistic baseline for customer churn scoring"
 requires-python = ">=3.11"
