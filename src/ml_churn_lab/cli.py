@@ -6,6 +6,6 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="ml-churn-lab")
     parser.add_argument("--input", default="sample.json")
     args = parser.parse_args(argv)
-    sample = normalize_record({"source": args.input, "step": 30})
+    sample = normalize_record({"source": args.input, "step": 31})
     print(json.dumps(sample))
     return 0
